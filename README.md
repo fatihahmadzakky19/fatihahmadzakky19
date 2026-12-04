@@ -1,8 +1,4 @@
-<div align="center">
 
-# Hiya, I'm Fatih Ahmad Zakky 👋
-
-### Frontend Developer | PPLG Student
  <div align="center">
 
 # Hiya, I'm Fatih Ahmad Zakky 👋
