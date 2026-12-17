@@ -29,14 +29,11 @@
 I'm a passionate Web Developer and PPLG student at <b>SMK Negeri 8 Semarang</b>, Indonesia.<br><br>
 I enjoy turning ideas into digital experiences through modern web technologies, thoughtful UI/UX design, and creative development.<br><br>
 Currently exploring and building projects with <b>React, Next.js, TypeScript, and 3D Web Development</b>.<br><br>
-
 I'm also passionate about the evolving world of <b>Artificial Intelligence (AI)</b>, actively keeping up with emerging technologies and developing strong skills in <b>Prompt Engineering</b> to leverage AI tools effectively, enhance productivity, and bring creative ideas to life.</b>.
     </td>
     <td valign="top" width="40%">
-      <h3>My favorite languages</h3>
-      <p>
-        <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="28" height="28" />
-        <img src="https://cdn.simpleicons.org/typescript/3178C6" width="28" height="28" />
+   <p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fatihahmadzakky19&layout=compact&hide_border=true&theme=tokyonight" alt="Top Languages" />
       </p>
     </td>
 </table>
@@ -59,13 +56,12 @@ I'm also passionate about the evolving world of <b>Artificial Intelligence (AI)<
 
 ---
 
-## 🎓 Education
+<h2 align="center">📊 GitHub Stats</h2>
 
-**SMK Negeri 8 Semarang**  
-Pengembangan Perangkat Lunak dan Gim (PPLG) | `2024 — 2027`
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=fatihahmadzakky19&show_icons=true&theme=tokyonight&hide_border=true" alt="Fatih Ahmad Zakky's GitHub Stats" />
+</p>
 
 ---
-
-### Thanks for visiting! 👋
 
 </div>
