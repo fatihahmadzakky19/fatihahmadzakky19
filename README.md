@@ -1,15 +1,47 @@
 <div align="center">
+# Fatih Ahmad Zakky
 
-# Hiya, I'm Fatih Ahmad Zakky 👋
+<p align="center">
+  <b>Frontend Developer |  Web Developer | PPLG Student </b>
+</p>
 
-I'm a Frontend Developer & PPLG Student at **SMK Negeri 8 Semarang**.
+<p align="center">
+  <i>"Turning ideas into meaningful digital solutions through technology, creativity, and innovation. Combining modern web technologies with creative thinking to build digital experiences that are useful, intuitive, and impactful."</i>
+</p>
 
-I build modern, responsive, and user-friendly web applications, and I'm currently learning **React, Next.js & TypeScript**.
+<p align="center">
+  <a href="https://github.com/fatihahmadzakky19">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/fatih-ahmad-zakky-undefined-6b2495429/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:fatihahmadzakky19@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0077B5?style=flat&logo=google-chrome&logoColor=white)](https://fatihdeveloper.netlify.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/fatihahmadzakky19)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:fatihahmadzakky19@gmail.com)
+---
 
+<table>
+  <tr>
+    <td valign="top" width="60%">
+I'm a passionate Web Developer and PPLG student at <b>SMK Negeri 8 Semarang</b>, Indonesia.<br><br>
+I enjoy turning ideas into digital experiences through modern web technologies, thoughtful UI/UX design, and creative development.<br><br>
+Currently exploring and building projects with <b>React, Next.js, TypeScript, and 3D Web Development</b>.<br><br>
+
+I'm also passionate about the evolving world of <b>Artificial Intelligence (AI)</b>, actively keeping up with emerging technologies and developing strong skills in <b>Prompt Engineering</b> to leverage AI tools effectively, enhance productivity, and bring creative ideas to life.</b>.
+    </td>
+    <td valign="top" width="40%">
+      <h3>My favorite languages</h3>
+      <p>
+        <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="28" height="28" />
+        <img src="https://cdn.simpleicons.org/typescript/3178C6" width="28" height="28" />
+      </p>
+    </td>
+</table>
+
+---
 ---
 
 ## 🛠️ Tech Stack
